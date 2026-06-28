@@ -1,0 +1,10 @@
+# Build context — everything below is regenerated inside the image by train.py
+data/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git/
+.gitignore
+README.md

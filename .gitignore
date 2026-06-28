@@ -1,0 +1,10 @@
+# Generated / downloaded — reproduced by `python train.py`
+data/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
